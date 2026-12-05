@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accueil - Pascal Delfosse</title>
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css" onerror="this.remove()">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css" onerror="this.remove()">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer onerror="this.remove()"></script>
+<style>
+:root {
+  --bg:#0d1117; --fg:#e6edf3; --panel:#161b22; --border:#30363d;
+  --accent:#7d8590; --metal:linear-gradient(135deg,#7d8590,#30363d,#7d8590);
+}
+[data-theme="light"] {
+  --bg:#f4f5f7; --fg:#1f2328; --panel:#ffffff; --border:#d0d7de;
+}
+[data-theme="light"] nav.main-menu ul, [data-theme="light"] nav.social-menu ul {
+  background:rgba(255,255,255,.95) !important; border-color:#5b8cb8 !important;
+}
+[data-theme="light"] .menu-link {
+  color:#1a3a6a !important; background:rgba(220,235,255,.7) !important;
+}
+[data-theme="light"] header.toolbar { background:rgba(220,235,255,.5) !important; }
+* { box-sizing:border-box; }
+html,body { margin:0; padding:0; background:var(--bg); color:var(--fg);
+  font-family:'Special Elite',Georgia,serif; min-height:100vh;
+  background-image:linear-gradient(90deg,rgba(48,54,61,.3) 1px,transparent 1px),linear-gradient(0deg,rgba(48,54,61,.3) 1px,transparent 1px); background-attachment:fixed; }
+@keyframes gradShift { from {background-position:0% 50%;} to {background-position:300% 50%;} }
+@keyframes fadeIn { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:none; } }
+.menu-link:hover { background:rgba(91,140,184,.85) !important; color:#fff !important; }
+.toolbar .btn:hover { filter:brightness(1.2); }
+.page-header { text-align:center; padding:28px 16px; background:linear-gradient(135deg,#0f2027,#2c5364,#4ca1af);
+  color:#fff; box-shadow:0 4px 12px rgba(0,0,0,.4); animation:fadeIn .3s ease-out; }
+.page-header h1 { margin:0 0 8px; font-size:2em; letter-spacing:1px;
+  text-shadow:2px 2px 4px rgba(0,0,0,.6); }
+.page-header p { margin:0; opacity:.95; }
+.intro { max-width:900px; margin:18px auto; padding:14px 20px; background:var(--panel);
+  border:1px solid var(--border); border-radius:8px; line-height:1.55;
+  animation:fadeIn .3s ease-out; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(180px, 1fr));
+  gap:14px; padding:18px; max-width:1400px; margin:0 auto;
+  justify-content:center; justify-items:center; }
+.grid-audio { display:grid; grid-template-columns:repeat(auto-fill, minmax(360px, 1fr));
+  gap:16px; padding:18px; max-width:1100px; margin:0 auto;
+  justify-content:center; justify-items:stretch; }
+.grid-collections { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 260px));
+  gap:20px; padding:24px; max-width:1300px; margin:0 auto;
+  justify-content:center; justify-items:center; }
+.tile { background:var(--panel); border:1px solid var(--border); border-radius:8px;
+  overflow:hidden; transition:transform .3s, box-shadow .3s;
+  display:flex; flex-direction:column; align-items:center; padding:8px;
+  animation:fadeIn .3s ease-out; }
+.tile:hover { transform:translateY(-3px); box-shadow:0 8px 20px rgba(0,0,0,.4); }
+.tile img, .tile video { max-width:100%; height:auto; display:block; cursor:pointer; }
+.tile .name { font-size:.78em; word-break:break-all; text-align:center;
+  margin:6px 0 2px; opacity:.9; }
+.tile .size { font-size:.7em; opacity:.6; }
+.tile-shape-img { clip-path:polygon(15% 0%,85% 0%,100% 100%,0% 100%); }
+.audio-tile { background:var(--panel); border:1px solid var(--border); border-radius:10px;
+  padding:14px 16px; display:flex; flex-direction:column; gap:8px;
+  animation:fadeIn .3s ease-out; width:100%; }
+.audio-tile:hover { box-shadow:0 6px 18px rgba(0,0,0,.4); }
+.audio-tile .name { font-weight:600; font-size:.95em; word-break:break-all; }
+.audio-tile .size { font-size:.78em; opacity:.65; }
+.audio-tile audio { width:100% !important; min-width:300px; height:40px;
+  display:block; background:#0d1117; border-radius:6px; }
+[data-theme="light"] .audio-tile audio { background:#e9ecef; }
+.collection-card { display:flex; flex-direction:column; align-items:center;
+  text-align:center; background:var(--panel); border:1px solid var(--border);
+  border-radius:12px; padding:16px; text-decoration:none; color:var(--fg);
+  transition:transform .3s, box-shadow .3s; width:100%; max-width:260px;
+  animation:fadeIn .3s ease-out; }
+.collection-card:hover { transform:translateY(-4px); box-shadow:0 10px 26px rgba(0,0,0,.5); }
+.collection-card .thumb { width:140px; height:140px; object-fit:cover;
+  border:3px solid #7d8590; background:#000; display:block; margin-bottom:10px; }
+.collection-card .thumb.shape-circle { border-radius:50%; }
+.collection-card .thumb.shape-hex { clip-path:polygon(25% 0%,75% 0%,100% 50%,75% 100%,25% 100%,0% 50%); border-radius:0; }
+.collection-card .thumb.shape-diamond { clip-path:polygon(50% 0%,100% 50%,50% 100%,0% 50%); border-radius:0; }
+.collection-card .thumb.shape-trapezoid { clip-path:polygon(15% 0%,85% 0%,100% 100%,0% 100%); border-radius:0; }
+.collection-card .thumb.shape-rect { border-radius:6px; width:200px; height:120px; }
+.collection-card .thumb.shape-square { border-radius:4px; }
+.collection-card h3 { margin:6px 0 4px; font-size:1.05em; color:#7d8590; }
+.collection-card p { margin:0; font-size:.82em; opacity:.85; line-height:1.4; }
+.collection-card .count { margin-top:8px; font-size:.78em; opacity:.7;
+  background:rgba(91,140,184,.2); padding:3px 10px; border-radius:10px; }
+.pagination { text-align:center; padding:18px; }
+.pagination a, .pagination span { display:inline-block; padding:6px 12px; margin:2px;
+  border:1px solid var(--border); border-radius:4px; text-decoration:none;
+  color:var(--fg); background:var(--panel); }
+.pagination .current { background:var(--accent); color:#fff; font-weight:bold;
+  cursor:default; }
+.pagination a:hover { filter:brightness(1.3); }
+.breadcrumb { max-width:1400px; margin:10px auto; padding:0 20px; font-size:.95em;
+  text-align:center; }
+.breadcrumb a { color:var(--accent); text-decoration:none; }
+.breadcrumb a:hover { text-decoration:underline; }
+.lightbox { position:fixed; inset:0; background:rgba(0,0,0,.92); display:none;
+  z-index:9999; align-items:center; justify-content:center; }
+.lightbox.open { display:flex; }
+.lightbox img { max-width:92%; max-height:92%; object-fit:contain; }
+.lightbox-close, .lightbox-prev, .lightbox-next { position:absolute; background:rgba(0,0,0,.6);
+  color:#fff; border:none; font-size:24px; padding:10px 16px; cursor:pointer;
+  border-radius:50%; }
+.lightbox-close { top:20px; right:20px; }
+.lightbox-prev { left:20px; top:50%; transform:translateY(-50%); }
+.lightbox-next { right:20px; top:50%; transform:translateY(-50%); }
+video { width:100%; max-width:520px; }
+footer.foot { text-align:center; padding:24px; opacity:.6; font-size:.85em; }
+@media (max-width:600px) {
+  .page-header h1 { font-size:1.4em; }
+  .grid { grid-template-columns:repeat(auto-fill, minmax(130px, 1fr)); gap:8px; padding:10px; }
+  .grid-audio { grid-template-columns:1fr; padding:10px; }
+  .audio-tile audio { min-width:0; }
+}
+</style>
+
+    <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+</head>
+<body>
+<nav class="main-menu" role="navigation" aria-label="Menu principal" style="display:flex !important;justify-content:center !important;align-items:center !important;width:100% !important;margin:8px auto !important;float:none !important;text-align:center !important;position:relative !important;z-index:5 !important;"><ul style="display:flex !important;flex-wrap:wrap;justify-content:center !important;gap:10px;margin:0 auto !important;padding:10px 14px;list-style:none;width:auto;background:rgba(35,45,60,.92);border:1px solid #4a6a8a;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.45);"><li style="margin:0;"><a class="menu-link active" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html" target="_blank" rel="noopener" style="color:#cfe6ff !important;text-decoration:none;padding:6px 12px;border-radius:6px;display:inline-block;font-weight:600;background:rgba(60,90,130,.45);border:1px solid #5b8cb8;transition:background .2s,color .2s;color:#fff !important;background:linear-gradient(135deg,#5b8cb8,#3a82f6) !important;border-color:#7db4ff !important;box-shadow:0 0 8px rgba(125,180,255,.5);">Accueil</a></li><li style="margin:0;"><a class="menu-link" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/proget/index.html" target="_blank" rel="noopener" style="color:#cfe6ff !important;text-decoration:none;padding:6px 12px;border-radius:6px;display:inline-block;font-weight:600;background:rgba(60,90,130,.45);border:1px solid #5b8cb8;transition:background .2s,color .2s;">Menu Rapide</a></li><li style="margin:0;"><a class="menu-link" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/sitealeatoire/index.html" target="_blank" rel="noopener" style="color:#cfe6ff !important;text-decoration:none;padding:6px 12px;border-radius:6px;display:inline-block;font-weight:600;background:rgba(60,90,130,.45);border:1px solid #5b8cb8;transition:background .2s,color .2s;">Aleatoire</a></li><li style="margin:0;"><a class="menu-link" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Les_Bannieres_De_Pascal/index.html" target="_blank" rel="noopener" style="color:#cfe6ff !important;text-decoration:none;padding:6px 12px;border-radius:6px;display:inline-block;font-weight:600;background:rgba(60,90,130,.45);border:1px solid #5b8cb8;transition:background .2s,color .2s;">Mes Bannieres</a></li><li style="margin:0;"><a class="menu-link" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Musique_Finale_Pascal/index.html" target="_blank" rel="noopener" style="color:#cfe6ff !important;text-decoration:none;padding:6px 12px;border-radius:6px;display:inline-block;font-weight:600;background:rgba(60,90,130,.45);border:1px solid #5b8cb8;transition:background .2s,color .2s;">Musique Pascal</a></li><li style="margin:0;"><a class="menu-link" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/menusociaux/index.html" target="_blank" rel="noopener" style="color:#cfe6ff !important;text-decoration:none;padding:6px 12px;border-radius:6px;display:inline-block;font-weight:600;background:rgba(60,90,130,.45);border:1px solid #5b8cb8;transition:background .2s,color .2s;">Menu Sociaux</a></li><li style="margin:0;"><a class="menu-link" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Mes-videos-Arts/index.html" target="_blank" rel="noopener" style="color:#cfe6ff !important;text-decoration:none;padding:6px 12px;border-radius:6px;display:inline-block;font-weight:600;background:rgba(60,90,130,.45);border:1px solid #5b8cb8;transition:background .2s,color .2s;">Mon Arts</a></li><li style="margin:0;"><a class="menu-link" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Video_En_Ligne/index.html" target="_blank" rel="noopener" style="color:#cfe6ff !important;text-decoration:none;padding:6px 12px;border-radius:6px;display:inline-block;font-weight:600;background:rgba(60,90,130,.45);border:1px solid #5b8cb8;transition:background .2s,color .2s;">Video en ligne</a></li><li style="margin:0;"><a class="menu-link" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/clipenligne/index.html" target="_blank" rel="noopener" style="color:#cfe6ff !important;text-decoration:none;padding:6px 12px;border-radius:6px;display:inline-block;font-weight:600;background:rgba(60,90,130,.45);border:1px solid #5b8cb8;transition:background .2s,color .2s;">Clips Video</a></li><li style="margin:0;"><a class="menu-link" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/HTML5Sticky/index.html" target="_blank" rel="noopener" style="color:#cfe6ff !important;text-decoration:none;padding:6px 12px;border-radius:6px;display:inline-block;font-weight:600;background:rgba(60,90,130,.45);border:1px solid #5b8cb8;transition:background .2s,color .2s;">Folie De Pascal</a></li><li style="margin:0;"><a class="menu-link" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Optical_Full_Life/index.htm" target="_blank" rel="noopener" style="color:#cfe6ff !important;text-decoration:none;padding:6px 12px;border-radius:6px;display:inline-block;font-weight:600;background:rgba(60,90,130,.45);border:1px solid #5b8cb8;transition:background .2s,color .2s;">Illution Optique</a></li></ul></nav>
+<nav class="social-menu" role="navigation" aria-label="Reseaux sociaux" style="display:flex !important;justify-content:center !important;align-items:center !important;width:100% !important;margin:8px auto !important;float:none !important;text-align:center !important;position:relative !important;z-index:5 !important;"><ul style="display:flex !important;flex-wrap:wrap;justify-content:center !important;gap:10px;margin:0 auto !important;padding:10px 14px;list-style:none;width:auto;background:rgba(35,45,60,.92);border:1px solid #4a6a8a;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.45);"><li style="margin:0;"><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener" style="color:#cfe6ff !important;text-decoration:none;padding:6px 12px;border-radius:6px;display:inline-block;font-weight:600;background:rgba(60,90,130,.45);border:1px solid #5b8cb8;transition:background .2s,color .2s;">Pinterest</a></li><li style="margin:0;"><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener" style="color:#cfe6ff !important;text-decoration:none;padding:6px 12px;border-radius:6px;display:inline-block;font-weight:600;background:rgba(60,90,130,.45);border:1px solid #5b8cb8;transition:background .2s,color .2s;">Flickr</a></li><li style="margin:0;"><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener" style="color:#cfe6ff !important;text-decoration:none;padding:6px 12px;border-radius:6px;display:inline-block;font-weight:600;background:rgba(60,90,130,.45);border:1px solid #5b8cb8;transition:background .2s,color .2s;">Tumblr</a></li><li style="margin:0;"><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener" style="color:#cfe6ff !important;text-decoration:none;padding:6px 12px;border-radius:6px;display:inline-block;font-weight:600;background:rgba(60,90,130,.45);border:1px solid #5b8cb8;transition:background .2s,color .2s;">X</a></li><li style="margin:0;"><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener" style="color:#cfe6ff !important;text-decoration:none;padding:6px 12px;border-radius:6px;display:inline-block;font-weight:600;background:rgba(60,90,130,.45);border:1px solid #5b8cb8;transition:background .2s,color .2s;">YouTube</a></li></ul></nav>
+<header class="toolbar" role="banner" style="display:flex !important;justify-content:center !important;align-items:center !important;width:100% !important;margin:8px auto !important;float:none !important;flex-wrap:wrap;gap:10px;padding:12px;text-align:center !important;position:relative !important;z-index:5 !important;background:rgba(35,45,60,.4);"><button type="button" class="btn btn-musique" data-musique-url="musique/index.html" aria-label="Ouvrir lecteur musique" style="background:linear-gradient(90deg,#ff3,#f3f,#3ff,#f93,#9f3);background-size:300% 100%;animation:gradShift 6s linear infinite;color:#000;border:none;padding:10px 22px;cursor:pointer;border-radius:8px;font-weight:bold;font-size:14px;">Musique</button><button type="button" class="btn btn-police" aria-label="Changer police" style="background:#2a4d7a;color:#fff;border:1px solid #5b8cb8;padding:10px 22px;border-radius:8px;cursor:pointer;font-size:14px;">Police</button><a class="btn btn-accueil" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html" style="background:#2a4d7a;color:#fff;padding:10px 22px;border-radius:8px;text-decoration:none;display:inline-block;border:1px solid #5b8cb8;font-size:14px;">Accueil</a><button type="button" class="btn btn-theme" aria-label="Basculer mode clair/sombre" style="background:#2a4d7a;color:#fff;border:1px solid #5b8cb8;padding:10px 22px;border-radius:8px;cursor:pointer;font-size:14px;">Mode clair/sombre</button></header>
+<section class="page-header" style="background:linear-gradient(135deg,#0f2027,#2c5364,#4ca1af)"><h1>Le site de Pascal Delfosse</h1><p>Artiste Contemporain &mdash; Galerie hors-ligne</p></section><div class="intro">Bienvenue sur la galerie locale. <strong>10 collections</strong>, <strong>865 medias</strong> indexes. Le site fonctionne entierement <strong>hors-ligne</strong> &mdash; double-cliquez sur n'importe quelle vignette ci-dessous pour explorer une collection. Le bouton <strong>Musique</strong> de la barre d'outils ouvre une fenetre secondaire qui poursuit la lecture pendant la navigation. Le bouton <strong>Police</strong> alterne 5 typographies persistantes, et <strong>Mode clair/sombre</strong> bascule le theme.</div><div class="grid-collections"><a class="collection-card" href="image/Genres_Divers_Gif%20%281%29/index.html"><img class="thumb shape-circle" src="image/Genres_Divers_Gif%20%281%29/web118.gif" alt="Genres_Divers_Gif (1)" loading="lazy"><h3>Genres_Divers_Gif (1)</h3><p>Boutons web vintage et icones webmaster. Le repertoire renferme principalement des fichiers web*.gif et webmaster_*.gif : boutons rond/carre clignotants, badges de signature, separateurs anciens style annees 90-2000.</p><span class="count">100 medias</span></a><a class="collection-card" href="image/Genres_Divers_Gif%20%282%29/index.html"><img class="thumb shape-hex" src="image/Genres_Divers_Gif%20%282%29/0.gif" alt="Genres_Divers_Gif (2)" loading="lazy"><h3>Genres_Divers_Gif (2)</h3><p>Animations diverses numerotees et horodatees. Melange de petits gifs sous noms courts (0.gif a 100.gif) et de captures horodatees (158xxxxx.gif), couvrant toutes themes : objets, expressions, scenes courtes.</p><span class="count">100 medias</span></a><a class="collection-card" href="image/Genres_Divers_Gif%20%283%29/index.html"><img class="thumb shape-diamond" src="image/Genres_Divers_Gif%20%283%29/17122466.gif" alt="Genres_Divers_Gif (3)" loading="lazy"><h3>Genres_Divers_Gif (3)</h3><p>Repertoire des animations a numeros longs (171xxxxx, 175xxxxx) avec quelques courts. Banque generaliste : ambiances, motifs, mini-scenes animees provenant de captures datees du fond de bibliotheque.</p><span class="count">100 medias</span></a><a class="collection-card" href="image/Genres_Divers_Gif%20%284%29/index.html"><img class="thumb shape-trapezoid" src="image/Genres_Divers_Gif%20%284%29/64.gif" alt="Genres_Divers_Gif (4)" loading="lazy"><h3>Genres_Divers_Gif (4)</h3><p>Numerotation classique 1-99 plus quelques pieces signees (bannieremaria, blink*). Le tiroir merge animations courtes basiques et boucles clignotantes simples.</p><span class="count">100 medias</span></a><a class="collection-card" href="image/Genres_Divers_Gif%20%285%29/index.html"><img class="thumb shape-rect" src="image/Genres_Divers_Gif%20%285%29/blink51.gif" alt="Genres_Divers_Gif (5)" loading="lazy"><h3>Genres_Divers_Gif (5)</h3><p>Specialite clignotants (blink28 a blink58) et signes personnalises : tableaux d'affichage, coupes de champagne, bisous (d-kuss.gif). Tiroir orient&eacute; messages clignotants et panneaux animes.</p><span class="count">100 medias</span></a><a class="collection-card" href="image/Genres_Divers_Gif%20%286%29/index.html"><img class="thumb shape-square" src="image/Genres_Divers_Gif%20%286%29/floating_balloons_custom_sign_md_nwm_v2.gif" alt="Genres_Divers_Gif (6)" loading="lazy"><h3>Genres_Divers_Gif (6)</h3><p>Enseignes sur mesure (custom_sign, hanging_ribbon, gauge_needle) cotoient impressions (imprim*pm.gif) et personnages classiques (garfield, frog, frankcydelire). Le repertoire le plus heterogene : signage + cartoons.</p><span class="count">100 medias</span></a><a class="collection-card" href="image/Genres_Divers_Gif%20%287%29/index.html"><img class="thumb shape-circle" src="image/Genres_Divers_Gif%20%287%29/kitty-pair.gif" alt="Genres_Divers_Gif (7)" loading="lazy"><h3>Genres_Divers_Gif (7)</h3><p>Cartoons et metaphores visuelles : kitty-pair, pink-black-cat, ptitelune, ainsi que puzzles personnalises (missing_custom_puzzle), des animations narratives (letter_into_computer, lead_horse_to_water). Mascottes + concepts.</p><span class="count">100 medias</span></a><a class="collection-card" href="image/Genres_Divers_Gif%20%288%29/index.html"><img class="thumb shape-hex" src="image/Genres_Divers_Gif%20%288%29/sheep.gif" alt="Genres_Divers_Gif (8)" loading="lazy"><h3>Genres_Divers_Gif (8)</h3><p>Animaux et activites : moutons, dalmatiens, ski, parapluies (umbrella-seat). Ajoute des timbres (timbre019), des cartoons et quelques boutons web. Ambiance ludique.</p><span class="count">100 medias</span></a><a class="collection-card" href="image/Genres_Divers_Gif%20%289%29/index.html"><img class="thumb shape-diamond" src="image/Genres_Divers_Gif%20%289%29/_clock.gif" alt="Genres_Divers_Gif (9)" loading="lazy"><h3>Genres_Divers_Gif (9)</h3><p>Bibliotheque webmaster_*.gif (icones, badges, separateurs) complete par une horloge animee (_clock.gif) et un grain Halloween (witch-on-broom). Format compact : 58 medias.</p><span class="count">58 medias</span></a><a class="collection-card" href="musique/index.html"><div class="thumb shape-trapezoid" style="display:flex;align-items:center;justify-content:center;color:#fff;font-weight:bold;text-align:center;padding:8px;">musique</div><h3>musique</h3><p>Selection de morceaux MP3. Le bouton Musique de la barre d'outils ouvre cette page dans une fenetre secondaire pour ecouter tout en navigant le reste de la galerie.</p><span class="count">7 medias</span></a></div>
+<footer class="foot">Le site de Pascal Delfosse &mdash; Artiste Contemporain &mdash; Hors-ligne</footer>
+<script>
+(function(){
+  'use strict';
+  function safeGet(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }
+  function safeSet(k,v){ try { localStorage.setItem(k,v); } catch(e){} }
+
+  var FONTS = [
+    "'Special Elite',Georgia,serif",
+    "'Courier New',Courier,monospace",
+    "Georgia,serif",
+    "'Trebuchet MS',sans-serif",
+    "Verdana,Geneva,sans-serif"
+  ];
+  var FONT_LABELS = ['Calligraphique','Courier','Georgia','Trebuchet','Verdana'];
+
+  function setStyle(el, styles){
+    if(!el) return;
+    for(var k in styles){ el.style.setProperty(k, styles[k], 'important'); }
+  }
+
+  function applyTheme(){
+    var t = safeGet('theme') || 'dark';
+    document.documentElement.setAttribute('data-theme', t);
+  }
+  function applyFont(){
+    var i = parseInt(safeGet('font-idx') || '0', 10);
+    if(isNaN(i) || i<0 || i>=FONTS.length) i = 0;
+    document.body.style.setProperty('font-family', FONTS[i], 'important');
+    var btn = document.querySelector('.btn-police');
+    if(btn) btn.textContent = 'Police: ' + FONT_LABELS[i];
+  }
+  function centerMenus(){
+    var sels = ['nav.main-menu','nav.social-menu','header.toolbar'];
+    sels.forEach(function(s){
+      var el = document.querySelector(s);
+      if(!el) return;
+      setStyle(el, {
+        'display':'flex',
+        'justify-content':'center',
+        'align-items':'center',
+        'width':'100%',
+        'margin-left':'auto',
+        'margin-right':'auto',
+        'float':'none',
+        'text-align':'center'
+      });
+      var ul = el.querySelector('ul');
+      if(ul){ setStyle(ul, {'margin-left':'auto','margin-right':'auto','justify-content':'center'}); }
+    });
+  }
+
+  var lbImages = [];
+  var lbIdx = 0;
+  function buildLb(){
+    if(document.querySelector('.lightbox')) return;
+    var lb = document.createElement('div');
+    lb.className = 'lightbox';
+    lb.innerHTML = '<button class="lightbox-close" aria-label="Fermer">&times;</button>'
+      + '<button class="lightbox-prev" aria-label="Precedent">&#8249;</button>'
+      + '<img alt="" />'
+      + '<button class="lightbox-next" aria-label="Suivant">&#8250;</button>';
+    document.body.appendChild(lb);
+  }
+  function openLb(idx){
+    buildLb();
+    var lb = document.querySelector('.lightbox');
+    var img = lb.querySelector('img');
+    lbImages = Array.prototype.slice.call(document.querySelectorAll('.tile img'));
+    if(lbImages.length === 0) return;
+    lbIdx = ((idx % lbImages.length) + lbImages.length) % lbImages.length;
+    img.src = lbImages[lbIdx].src;
+    img.alt = lbImages[lbIdx].alt || '';
+    lb.classList.add('open');
+  }
+  function closeLb(){
+    var lb = document.querySelector('.lightbox');
+    if(lb) lb.classList.remove('open');
+  }
+  function lbNav(d){ openLb(lbIdx + d); }
+
+  document.addEventListener('click', function(e){
+    var t = e.target;
+    var bm = t.closest && t.closest('.btn-musique');
+    if(bm){
+      var url = bm.getAttribute('data-musique-url');
+      if(url){
+        window.open(url, 'lecteurMusique', 'width=480,height=380,scrollbars=yes,resizable=yes');
+      }
+      e.preventDefault(); return;
+    }
+    var bt = t.closest && t.closest('.btn-theme');
+    if(bt){
+      var cur = document.documentElement.getAttribute('data-theme') || 'dark';
+      var next = cur === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      safeSet('theme', next);
+      e.preventDefault(); return;
+    }
+    var bf = t.closest && t.closest('.btn-police');
+    if(bf){
+      var i = parseInt(safeGet('font-idx') || '0', 10);
+      if(isNaN(i)) i = 0;
+      i = (i + 1) % FONTS.length;
+      safeSet('font-idx', String(i));
+      applyFont();
+      e.preventDefault(); return;
+    }
+    if(t.closest && t.closest('.lightbox-close')){ closeLb(); return; }
+    if(t.closest && t.closest('.lightbox-prev')){ lbNav(-1); return; }
+    if(t.closest && t.closest('.lightbox-next')){ lbNav(1); return; }
+    var tile = t.closest && t.closest('.tile');
+    if(tile && t.tagName === 'IMG'){
+      var imgs = Array.prototype.slice.call(document.querySelectorAll('.tile img'));
+      var idx = imgs.indexOf(t);
+      if(idx >= 0){ openLb(idx); }
+      return;
+    }
+  });
+
+  document.addEventListener('keydown', function(e){
+    var lb = document.querySelector('.lightbox.open');
+    if(!lb) return;
+    if(e.key === 'Escape') closeLb();
+    else if(e.key === 'ArrowLeft') lbNav(-1);
+    else if(e.key === 'ArrowRight') lbNav(1);
+  });
+
+  function init(){
+    applyTheme();
+    applyFont();
+    centerMenus();
+  }
+  if(document.readyState === 'loading'){
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+</body>
+</html>
